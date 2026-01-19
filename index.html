@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed's PUBG</title>
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --card: #ffffff;
+            --muted: #6b7280;
+            --accent: #0b63ff;
+            --max-width: 1100px;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--bg);
+            color: #111827;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 28px auto 8px;
+            padding: 0 16px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            margin: 0 0 6px
+        }
+
+        p.lead {
+            margin: 0;
+            color: var(--muted)
+        }
+
+        .videos {
+            max-width: var(--max-width);
+            margin: 18px auto 40px;
+            padding: 0 16px;
+        }
+
+        .videos h2 {
+            margin: 0 0 12px;
+            font-size: 1.15rem
+        }
+
+        /* responsive grid for video cards */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .video-card {
+            background: var(--card);
+            padding: 0;
+            /* remove inner white gap so video touches card edge */
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            align-items: stretch;
+            overflow: hidden;
+            /* ensure card radius clips the video */
+        }
+
+        .video-card a.download {
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .video-card .meta {
+            padding: 12px;
+            /* separate area for the link/action */
+        }
+
+        .video-card a.download:hover {
+            text-decoration: underline
+        }
+
+        /* Make video fully responsive and remove extra borders/outlines */
+        .video-card video {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            background: #000;
+            border-radius: 0;
+            /* let the card's border-radius handle rounding */
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            padding: 18px 16px;
+        }
+
+        /* small screens tweaks */
+        @media (max-width:420px) {
+            h1 {
+                font-size: 1.25rem
+            }
+
+            .container {
+                margin-top: 18px
+            }
+
+            .video-card {
+                padding: 10px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Welcome to Ahmed's PUBG (Gabra)</h1>
+        <p class="lead">Watch gameplay videos <br> id PUBG ="5634399469"</p>
+    </div>
+
+    <section class="videos" aria-labelledby="videos-heading">
+        <h2 id="videos-heading">Gameplay Videos</h2>
+
+        <div class="video-grid">
+            <article class="video-card">
+                <a class="download" download="Gabra" href="videos/Screenrecorder-2023-02-04-14-22-40-464.mp4">Download
+                    video</a>
+                <video src="videos/Screenrecorder-2023-02-04-14-22-40-464.mp4" controls autoplay muted
+                    playsinline></video>
+            </article>
+
+            <article class="video-card">
+                <a class="download" download="Gabra" href="videos/Screenrecorder-2023-04-11-22-38-22-846.mp4">Download
+                    video</a>
+                <video src="videos/Screenrecorder-2023-04-11-22-38-22-846.mp4" controls autoplay muted
+                    playsinline></video>
+            </article>
+
+            <article class="video-card">
+                <a class="download" download="Gabra" href="videos/Screenrecorder-2023-04-17-14-48-44-574.mp4">Download
+                    video</a>
+                <video src="videos/Screenrecorder-2023-04-17-14-48-44-574.mp4" controls autoplay muted
+                    playsinline></video>
+            </article>
+
+            <article class="video-card">
+                <a class="download" download="Gabra" href="videos/Screenrecorder-2023-04-25-22-12-01-814.mp4">Download
+                    video</a>
+                <video src="videos/Screenrecorder-2023-04-25-22-12-01-814.mp4" controls autoplay muted
+                    playsinline></video>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ahmed's PUBG. All rights reserved. <br>id PUBG = "5634399469"</p>
+    </footer>
+
+</body>
+
+</html>
